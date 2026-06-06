@@ -1,0 +1,18 @@
+# Ignore raw data and generated artifacts
+/data/images/
+/data/masks/
+/dataset/
+/outputs/
+/task_1_segmentation/Model_Weights/
+/task_1_landmark/Model_Weights/
+
+# Ignore model checkpoints and temporary files
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# Ignore system files
+*.pyc
+__pycache__/
+.DS_Store
